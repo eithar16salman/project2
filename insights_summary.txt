@@ -1,0 +1,5 @@
+Top performing category: Technology with total sales of 836154.03
+Top performing region: West with total sales of 725457.82
+Best sales month: November 2017 with total sales of 118447.82
+Top customer by sales: Sean Miller with total sales of 25043.05
+Lowest profit sub-category: Tables with total profit of -17725.48
